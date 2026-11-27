@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Notes: Privacy Policy</title>
+<style>
+  body { font: 16px/1.6 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color: #2c2c2a;
+         background: #fdf8ee; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; }
+  .date { color: #6b6a64; margin: 0 0 20px; }
+  hr { border: 0; border-top: 1px solid #e3d9c2; margin: 40px 0; }
+  a { color: #8a5609; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1f1d19; color: #ece9e1; }
+    .date { color: #a8a69d; }
+    hr { border-top-color: #45403a; }
+    a { color: #fac775; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy for Meeting Notes</h1>
+<p class="date">Last updated: 27 November 2026 · <a href="#zh">简体中文</a></p>
+
+<p>Meeting Notes is a Mac app that turns a meeting recording into a transcript and notes.</p>
+
+<h2>What we collect</h2>
+<p>Nothing. The app has no account, no analytics, no advertising and no tracking. We, the developer, receive no data from the app.</p>
+
+<h2>What stays on your Mac</h2>
+<ul>
+  <li>The recordings you open. The video and the sound are never uploaded.</li>
+  <li>The transcripts and notes the app writes, in the folder you choose.</li>
+  <li>Your settings. API keys are stored in the macOS Keychain.</li>
+</ul>
+
+<h2>When the app uses the network</h2>
+<ol>
+  <li><strong>Speech model.</strong> On the first run, after asking, the app downloads a speech recognition model from the public WhisperKit repository on Hugging Face. No recording or transcript is sent.</li>
+  <li><strong>Summary service.</strong> If you choose a summary service in Settings (for example Claude, OpenAI, DeepSeek or MiniMax), the app sends the transcript text of the recording to that service, with the API key you entered, when you press Start or "Retry summary". The transcript text contains what was said, the captions and the text shown on shared screens. That service handles the text under its own terms and privacy policy.</li>
+  <li><strong>Copy for Claude.</strong> If you choose this instead of a service, the app sends nothing. It prepares a text file and you decide where to paste it.</li>
+</ol>
+
+<h2>Your choices</h2>
+<p>You choose the service, or none, in Settings. To remove what the app stored, delete the output folder and remove the app.</p>
+
+<h2>Contact</h2>
+<p><a href="mailto:davie.vie@outlook.com">davie.vie@outlook.com</a></p>
+
+<hr>
+
+<h1 id="zh" lang="zh-Hans">“会议纪要”隐私政策</h1>
+<p class="date" lang="zh-Hans">最后更新：2026 年 11 月 27 日</p>
+
+<div lang="zh-Hans">
+<p>“会议纪要”是一款 Mac 应用，把会议录像变成文字稿和纪要。</p>
+
+<h2>我们收集什么</h2>
+<p>不收集任何数据。应用没有账号、没有统计分析、没有广告，也不做跟踪。开发者不会从应用收到任何数据。</p>
+
+<h2>哪些内容留在你的 Mac 上</h2>
+<ul>
+  <li>你打开的录像。视频和声音不会上传。</li>
+  <li>应用写出的文字稿和纪要，保存在你选定的文件夹里。</li>
+  <li>你的设置。API 密钥保存在 macOS 钥匙串里。</li>
+</ul>
+
+<h2>应用何时使用网络</h2>
+<ol>
+  <li><strong>语音模型。</strong>首次运行时，应用在征得同意后从 Hugging Face 上公开的 WhisperKit 模型库下载语音识别模型。不会发送任何录像或文字稿。</li>
+  <li><strong>纪要服务。</strong>如果你在设置里选择了某个纪要服务（例如 Claude、OpenAI、DeepSeek 或 MiniMax），在你点“开始”或“重试纪要”时，应用会用你填写的 API 密钥，把这段录像的文字稿文本发送给该服务。文字稿文本包括发言内容、字幕和共享屏幕上显示的文字。该服务按其自身的条款和隐私政策处理这些文本。</li>
+  <li><strong>复制给 Claude。</strong>如果你选择这一项而不是某个服务，应用不发送任何内容，只准备一个文本文件，粘贴到哪里由你决定。</li>
+</ol>
+
+<h2>你的选择</h2>
+<p>使用哪个服务，或者不使用任何服务，由你在设置里决定。要清除应用保存的内容，删除输出文件夹并移除应用即可。</p>
+
+<h2>联系方式</h2>
+<p><a href="mailto:davie.vie@outlook.com">davie.vie@outlook.com</a></p>
+</div>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Notes: Support</title>
+<style>
+  body { font: 16px/1.6 -apple-system, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color: #2c2c2a;
+         background: #fdf8ee; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 28px 0 6px; }
+  h3 { font-size: 16px; margin: 18px 0 2px; }
+  h3 + p { margin-top: 0; }
+  .date { color: #6b6a64; margin: 0 0 20px; }
+  hr { border: 0; border-top: 1px solid #e3d9c2; margin: 40px 0; }
+  a { color: #8a5609; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1f1d19; color: #ece9e1; }
+    .date { color: #a8a69d; }
+    hr { border-top-color: #45403a; }
+    a { color: #fac775; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Meeting Notes: Support</h1>
+<p class="date"><a href="#zh">简体中文</a> · <a href="privacy.html">Privacy Policy</a></p>
+
+<h2>Contact</h2>
+<p>Questions and problems: <a href="mailto:davie.vie@outlook.com">davie.vie@outlook.com</a>. Please say which macOS version you use and what the app showed.</p>
+
+<h2>Common questions</h2>
+
+<h3>The first run takes a long time.</h3>
+<p>The app downloads its speech recognition model once (more than 1 GB). Later runs start at once.</p>
+
+<h3>The notes were not written.</h3>
+<p>Open the output folder and look at <code>work/api-log.txt</code>; it shows the reply of the summary service. Check the API key in Settings, then press "Retry summary". The transcript files are kept in any case.</p>
+
+<h3>Where are my files?</h3>
+<p>In the folder set in Settings under "Output folder". "Open folder" on the result screen shows them.</p>
+
+<h3>Do I need an API key?</h3>
+<p>Only for automatic notes. Without one, choose "Copy for Claude" in Settings: the app writes the transcript and a text you can paste into a chat assistant yourself.</p>
+
+<h3>Does my recording leave the Mac?</h3>
+<p>No. The video and the sound stay on the Mac. Only the transcript text is sent, and only to the summary service you chose. See the <a href="privacy.html">Privacy Policy</a>.</p>
+
+<hr>
+
+<h1 id="zh" lang="zh-Hans">“会议纪要”技术支持</h1>
+<p class="date" lang="zh-Hans"><a href="privacy.html#zh">隐私政策</a></p>
+
+<div lang="zh-Hans">
+<h2>联系方式</h2>
+<p>有疑问或遇到问题，请发邮件到 <a href="mailto:davie.vie@outlook.com">davie.vie@outlook.com</a>，并说明你的 macOS 版本和应用显示的内容。</p>
+
+<h2>常见问题</h2>
+
+<h3>首次运行很慢。</h3>
+<p>应用需要下载一次语音识别模型（超过 1 GB）。之后的运行会立即开始。</p>
+
+<h3>纪要没有生成。</h3>
+<p>打开输出文件夹，查看 <code>work/api-log.txt</code>，里面有纪要服务的返回内容。检查设置里的 API 密钥，然后点“重试纪要”。文字稿文件无论如何都会保留。</p>
+
+<h3>文件在哪里？</h3>
+<p>在设置里“输出文件夹”指定的位置。结果界面上的“打开文件夹”可以直接显示。</p>
+
+<h3>必须有 API 密钥吗？</h3>
+<p>只有自动生成纪要才需要。没有密钥时，在设置里选择“复制给 Claude”：应用会写出文字稿，以及一份可以自己粘贴到聊天助手里的文本。</p>
+
+<h3>录像会离开我的 Mac 吗？</h3>
+<p>不会。视频和声音都留在 Mac 上。只发送文字稿文本，并且只发给你选择的纪要服务。详见<a href="privacy.html#zh">隐私政策</a>。</p>
+</div>
+
+</main>
+</body>
+</html>
